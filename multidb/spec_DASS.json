@@ -1,0 +1,48 @@
+{
+ "db": "DASS",
+ "A": [
+  "Q3A",
+  "Q5A",
+  "Q10A",
+  "Q13A",
+  "Q2A",
+  "Q4A",
+  "Q7A",
+  "Q9A"
+ ],
+ "B": [
+  "Q1A",
+  "Q6A",
+  "Q8A",
+  "Q11A",
+  "Q16A",
+  "Q17A",
+  "Q15A",
+  "Q19A"
+ ],
+ "units": [
+  "DASS_01",
+  "DASS_02",
+  "DASS_03",
+  "DASS_04",
+  "DASS_05",
+  "DASS_06",
+  "DASS_07",
+  "DASS_08",
+  "DASS_09"
+ ],
+ "n_by_unit": {
+  "DASS_01": 4000,
+  "DASS_02": 4000,
+  "DASS_03": 4000,
+  "DASS_04": 4000,
+  "DASS_05": 4000,
+  "DASS_06": 4000,
+  "DASS_07": 4000,
+  "DASS_08": 4000,
+  "DASS_09": 4000
+ },
+ "n_candidates": 9,
+ "source": "Open-Source Psychometrics DASS-42",
+ "note": ""
+}

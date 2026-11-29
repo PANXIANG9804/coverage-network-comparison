@@ -1,0 +1,37 @@
+{
+ "db": "NHANES",
+ "A": [
+  "DPQ010",
+  "DPQ020",
+  "DPQ030",
+  "DPQ040",
+  "DPQ050",
+  "DPQ060",
+  "DPQ070",
+  "DPQ080",
+  "DPQ090"
+ ],
+ "B": [
+  "HUQ010",
+  "BMXBMI",
+  "BMXWAIST",
+  "LBXGH"
+ ],
+ "units": [
+  "2011",
+  "2013",
+  "2015",
+  "2017",
+  "2021"
+ ],
+ "n_by_unit": {
+  "2011": 4000,
+  "2013": 4000,
+  "2015": 4000,
+  "2017": 4000,
+  "2021": 4000
+ },
+ "n_candidates": 5,
+ "source": "NHANES 2011-2023: PHQ-9 items, self-rated health, BMI, waist, HbA1c",
+ "note": "unit = survey cycle"
+}

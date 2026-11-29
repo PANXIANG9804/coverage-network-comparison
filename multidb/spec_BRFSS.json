@@ -1,0 +1,54 @@
+{
+ "db": "BRFSS",
+ "A": [
+  "GENHLTH",
+  "PHYSHLTH",
+  "MENTHLTH",
+  "PERSDOC3",
+  "EXERANY2",
+  "ADDEPEV3",
+  "DIABETE4",
+  "SMOKE100"
+ ],
+ "B": [
+  "_BMI5",
+  "CHECKUP1",
+  "MEDCOST1",
+  "_AGEG5YR",
+  "EDUCA",
+  "INCOME3",
+  "CVDINFR4",
+  "ASTHMA3"
+ ],
+ "units": [
+  "11_2024",
+  "23_2023",
+  "26_2022",
+  "26_2023",
+  "2_2024",
+  "36_2022",
+  "39_2023",
+  "41_2023",
+  "51_2022",
+  "53_2022",
+  "56_2023",
+  "8_2023"
+ ],
+ "n_by_unit": {
+  "11_2024": 2306,
+  "23_2023": 4000,
+  "26_2022": 4000,
+  "26_2023": 4000,
+  "2_2024": 3872,
+  "36_2022": 4000,
+  "39_2023": 4000,
+  "41_2023": 4000,
+  "51_2022": 4000,
+  "53_2022": 4000,
+  "56_2023": 3164,
+  "8_2023": 4000
+ },
+ "n_candidates": 151,
+ "source": "BRFSS 2022-2024 core: health days, usual doctor, exercise, chronic conditions, access, demographics",
+ "note": "unit = state x year"
+}

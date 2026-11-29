@@ -1,0 +1,46 @@
+{
+ "db": "PIRLS2021",
+ "A": [
+  "ASBGHRL",
+  "ASBGSSB",
+  "ASBGSB",
+  "ASBGSEC"
+ ],
+ "B": [
+  "ASBGERL",
+  "ASBGDRL",
+  "ASBGSLR",
+  "ASBGSCR"
+ ],
+ "units": [
+  "ADU",
+  "ALB",
+  "BFL",
+  "BHR",
+  "CBC",
+  "ESP",
+  "HRV",
+  "KAZ",
+  "NZL",
+  "SAU",
+  "SRB",
+  "ZA6"
+ ],
+ "n_by_unit": {
+  "ADU": 3040,
+  "ALB": 3501,
+  "BFL": 4000,
+  "BHR": 4000,
+  "CBC": 2427,
+  "ESP": 4000,
+  "HRV": 3574,
+  "KAZ": 4000,
+  "NZL": 2187,
+  "SAU": 2689,
+  "SRB": 3690,
+  "ZA6": 4000
+ },
+ "n_candidates": 57,
+ "source": "IEA PIRLS 2021 student questionnaire scales",
+ "note": "65 country files scanned, 65 with all scales"
+}

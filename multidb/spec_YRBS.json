@@ -1,0 +1,38 @@
+{
+ "db": "YRBS",
+ "A": [
+  "q9",
+  "q10",
+  "q12",
+  "q14",
+  "q22",
+  "q29",
+  "q33",
+  "q36"
+ ],
+ "B": [
+  "q41",
+  "q42",
+  "q47",
+  "q48",
+  "q49",
+  "q52",
+  "q53",
+  "q69"
+ ],
+ "units": [
+  "2023_01",
+  "2023_02",
+  "2023_03",
+  "2025_01"
+ ],
+ "n_by_unit": {
+  "2023_01": 4000,
+  "2023_02": 4000,
+  "2023_03": 4000,
+  "2025_01": 4000
+ },
+ "n_candidates": 4,
+ "source": "YRBS national 2023 and 2025: 16 ordinal questionnaire items with least item nonresponse in 2023",
+ "note": "items chosen by data (>=3 categories, <10% missing in 2023, present in 2025); unit = year x disjoint chunk"
+}

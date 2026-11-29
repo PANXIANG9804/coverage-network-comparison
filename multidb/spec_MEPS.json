@@ -1,0 +1,58 @@
+{
+ "db": "MEPS",
+ "A": [
+  "ADGENH",
+  "ADDAYA",
+  "ADCLIM",
+  "ADPALS",
+  "ADPWLM",
+  "ADMALS",
+  "ADMWLM",
+  "ADPAIN",
+  "ADCAPE",
+  "ADNRGY",
+  "ADDOWN",
+  "ADSOCA"
+ ],
+ "B": [
+  "ADNERV",
+  "ADHOPE",
+  "ADREST",
+  "ADSAD",
+  "ADEFRT",
+  "ADWRTH",
+  "ADINTR",
+  "ADDPRS"
+ ],
+ "units": [
+  "HC-202_01",
+  "HC-202_02",
+  "HC-210_01",
+  "HC-210_02",
+  "HC-217_01",
+  "HC-226_01",
+  "HC-234_01",
+  "HC-235_01",
+  "HC-236_01",
+  "HC-245_01",
+  "HC-252_01",
+  "HC-257_01"
+ ],
+ "n_by_unit": {
+  "HC-202_01": 4000,
+  "HC-202_02": 4000,
+  "HC-210_01": 4000,
+  "HC-210_02": 4000,
+  "HC-217_01": 4000,
+  "HC-226_01": 4000,
+  "HC-234_01": 2890,
+  "HC-235_01": 4000,
+  "HC-236_01": 4000,
+  "HC-245_01": 3447,
+  "HC-252_01": 3737,
+  "HC-257_01": 4000
+ },
+ "n_candidates": 15,
+ "source": "MEPS longitudinal panel files, SF-12 and K6/PHQ-2 items",
+ "note": "panels HC-244,HC-217,HC-210,HC-226,HC-245,HC-234,HC-202,HC-235,HC-257,HC-225,HC-252,HC-236"
+}

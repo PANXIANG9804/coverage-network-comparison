@@ -1,0 +1,54 @@
+{
+ "db": "PISA2015",
+ "A": [
+  "ESCS",
+  "DISCLISCI",
+  "TEACHSUP",
+  "PERFEED",
+  "EMOSUPS",
+  "BELONG",
+  "ANXTEST",
+  "MOTIVAT"
+ ],
+ "B": [
+  "JOYSCIE",
+  "INTBRSCI",
+  "INSTSCIE",
+  "SCIEEFF",
+  "EPIST",
+  "SCIEACT",
+  "ENVAWARE",
+  "ENVOPT"
+ ],
+ "units": [
+  "ARE",
+  "ESP",
+  "FRA",
+  "GRC",
+  "HRV",
+  "HUN",
+  "JPN",
+  "MEX",
+  "POL",
+  "SVK",
+  "TUN",
+  "USA"
+ ],
+ "n_by_unit": {
+  "ARE": 4000,
+  "ESP": 4000,
+  "FRA": 4000,
+  "GRC": 4000,
+  "HRV": 4000,
+  "HUN": 3934,
+  "JPN": 4000,
+  "MEX": 4000,
+  "POL": 4000,
+  "SVK": 4000,
+  "TUN": 3408,
+  "USA": 4000
+ },
+ "n_candidates": 53,
+ "source": "OECD PISA 2015 student questionnaire, derived indices",
+ "note": ""
+}

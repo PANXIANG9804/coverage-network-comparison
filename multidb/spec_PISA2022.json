@@ -1,0 +1,54 @@
+{
+ "db": "PISA2022",
+ "A": [
+  "ESCS",
+  "BELONG",
+  "BULLIED",
+  "FEELSAFE",
+  "TEACHSUP",
+  "DISCLIM",
+  "FAMSUP",
+  "RELATST"
+ ],
+ "B": [
+  "MATHEFF",
+  "ANXMAT",
+  "MATHPERS",
+  "CURIOAGR",
+  "PERSEVAGR",
+  "STRESAGR",
+  "EMOCOAGR",
+  "COOPAGR"
+ ],
+ "units": [
+  "CHE",
+  "CZE",
+  "FIN",
+  "HKG",
+  "IRL",
+  "ISL",
+  "KOR",
+  "LTU",
+  "NLD",
+  "NZL",
+  "PRT",
+  "SGP"
+ ],
+ "n_by_unit": {
+  "CHE": 3947,
+  "CZE": 4000,
+  "FIN": 4000,
+  "HKG": 4000,
+  "IRL": 4000,
+  "ISL": 2123,
+  "KOR": 4000,
+  "LTU": 4000,
+  "NLD": 3781,
+  "NZL": 3408,
+  "PRT": 4000,
+  "SGP": 4000
+ },
+ "n_candidates": 27,
+ "source": "OECD PISA 2022 student questionnaire, derived indices",
+ "note": ""
+}

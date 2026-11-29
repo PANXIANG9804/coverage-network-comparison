@@ -1,0 +1,54 @@
+{
+ "db": "HBSC",
+ "A": [
+  "headache",
+  "stomachache",
+  "backache",
+  "feellow",
+  "irritable",
+  "nervous",
+  "sleepdificulty",
+  "dizzy"
+ ],
+ "B": [
+  "health",
+  "lifesat",
+  "famhelp",
+  "famsup",
+  "friendhelp",
+  "friendcounton",
+  "likeschool",
+  "schoolpressure"
+ ],
+ "units": [
+  "124000_2018",
+  "191000_2018",
+  "250000_2014",
+  "372000_2014",
+  "40000_2018",
+  "498000_2014",
+  "56002_2014",
+  "616000_2018",
+  "703000_2014",
+  "724000_2014",
+  "8000_2014",
+  "804000_2018"
+ ],
+ "n_by_unit": {
+  "124000_2018": 4000,
+  "191000_2018": 4000,
+  "250000_2014": 4000,
+  "372000_2014": 3503,
+  "40000_2018": 3840,
+  "498000_2014": 4000,
+  "56002_2014": 4000,
+  "616000_2018": 4000,
+  "703000_2014": 4000,
+  "724000_2014": 4000,
+  "8000_2014": 4000,
+  "804000_2018": 4000
+ },
+ "n_candidates": 77,
+ "source": "HBSC open-access data 2010, 2014, 2018: symptom checklist, life satisfaction, support, school",
+ "note": "unit = country x round"
+}

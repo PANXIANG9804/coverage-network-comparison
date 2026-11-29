@@ -1,0 +1,53 @@
+{
+ "db": "TALIS2018",
+ "A": [
+  "T3SEINS",
+  "T3SEENG",
+  "T3SECLS",
+  "T3JSENV",
+  "T3JSPRO",
+  "T3WELS",
+  "T3WLOAD",
+  "T3STUD"
+ ],
+ "B": [
+  "T3DISC",
+  "T3PERUT",
+  "T3SOCUT",
+  "T3VALP",
+  "T3COLES",
+  "T3EXCH",
+  "T3TPRA"
+ ],
+ "units": [
+  "AUS",
+  "BEL",
+  "BGR",
+  "HRV",
+  "HUN",
+  "ITA",
+  "JPN",
+  "KAZ",
+  "KOR",
+  "PRT",
+  "ROU",
+  "SGP"
+ ],
+ "n_by_unit": {
+  "AUS": 2711,
+  "BEL": 4000,
+  "BGR": 2633,
+  "HRV": 2850,
+  "HUN": 2744,
+  "ITA": 2670,
+  "JPN": 2925,
+  "KAZ": 4000,
+  "KOR": 2557,
+  "PRT": 3291,
+  "ROU": 2951,
+  "SGP": 2999
+ },
+ "n_candidates": 27,
+ "source": "OECD TALIS 2018 lower-secondary teacher questionnaire, scale scores",
+ "note": "T3COOP is left out: it is a composite of T3EXCH and T3COLES."
+}

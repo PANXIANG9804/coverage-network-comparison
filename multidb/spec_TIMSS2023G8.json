@@ -1,0 +1,53 @@
+{
+ "db": "TIMSS2023G8",
+ "A": [
+  "BSBGHER",
+  "BSBGSSB",
+  "BSBGSB",
+  "BSBGSLM",
+  "BSBGICM",
+  "BSBGDML",
+  "BSBGSCM",
+  "BSBGSVM"
+ ],
+ "B": [
+  "BSBGSLS",
+  "BSBGICS",
+  "BSBGSCS",
+  "BSBGSVS",
+  "BSBGSEC",
+  "BSBGDSL",
+  "BSBGVEP"
+ ],
+ "units": [
+  "AAD",
+  "ARE",
+  "ASH",
+  "BHR",
+  "BRA",
+  "CHL",
+  "HKG",
+  "ITA",
+  "JPN",
+  "MYS",
+  "TWN",
+  "USA"
+ ],
+ "n_by_unit": {
+  "AAD": 4000,
+  "ARE": 4000,
+  "ASH": 4000,
+  "BHR": 3632,
+  "BRA": 4000,
+  "CHL": 3864,
+  "HKG": 3586,
+  "ITA": 3979,
+  "JPN": 2788,
+  "MYS": 4000,
+  "TWN": 4000,
+  "USA": 4000
+ },
+ "n_candidates": 28,
+ "source": "IEA TIMSS 2023 grade 8 student questionnaire scales",
+ "note": "47 country files scanned, 47 with all scales"
+}

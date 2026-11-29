@@ -1,0 +1,52 @@
+{
+ "db": "PISA2018",
+ "A": [
+  "ESCS",
+  "PERFEED",
+  "EMOSUPS",
+  "BELONG",
+  "BEINGBULLIED",
+  "ATTLNACT",
+  "COMPETE"
+ ],
+ "B": [
+  "WORKMAST",
+  "GFOFAIL",
+  "EUDMO",
+  "SWBP",
+  "RESILIENCE",
+  "MASTGOAL",
+  "SCREADCOMP"
+ ],
+ "units": [
+  "ARG",
+  "DEU",
+  "FIN",
+  "FRA",
+  "IDN",
+  "JPN",
+  "LTU",
+  "MDA",
+  "QAT",
+  "QRT",
+  "SRB",
+  "UKR"
+ ],
+ "n_by_unit": {
+  "ARG": 4000,
+  "DEU": 2060,
+  "FIN": 4000,
+  "FRA": 4000,
+  "IDN": 4000,
+  "JPN": 4000,
+  "LTU": 4000,
+  "MDA": 4000,
+  "QAT": 4000,
+  "QRT": 4000,
+  "SRB": 3965,
+  "UKR": 4000
+ },
+ "n_candidates": 61,
+ "source": "OECD PISA 2018 student questionnaire, derived indices",
+ "note": ""
+}

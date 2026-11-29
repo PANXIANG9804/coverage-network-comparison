@@ -1,0 +1,54 @@
+{
+ "db": "ESS",
+ "A": [
+  "ppltrst",
+  "pplfair",
+  "pplhlp",
+  "trstprl",
+  "trstlgl",
+  "trstplc",
+  "trstplt",
+  "happy"
+ ],
+ "B": [
+  "stflife",
+  "stfeco",
+  "stfgov",
+  "stfdem",
+  "stfedu",
+  "stfhlth",
+  "health",
+  "sclmeet"
+ ],
+ "units": [
+  "CZ_R2",
+  "CZ_R8",
+  "DE_R1",
+  "DE_R5",
+  "DE_R9",
+  "FI_R6",
+  "GB_R3",
+  "GB_R9",
+  "IE_R7",
+  "IL_R8",
+  "IT_R8",
+  "IT_R9"
+ ],
+ "n_by_unit": {
+  "CZ_R2": 2399,
+  "CZ_R8": 2107,
+  "DE_R1": 2624,
+  "DE_R5": 2693,
+  "DE_R9": 2205,
+  "FI_R6": 2095,
+  "GB_R3": 2088,
+  "GB_R9": 2001,
+  "IE_R7": 2063,
+  "IL_R8": 2163,
+  "IT_R8": 2243,
+  "IT_R9": 2353
+ },
+ "n_candidates": 42,
+ "source": "European Social Survey rounds 1-11, trust and satisfaction items",
+ "note": "unit = country x round"
+}

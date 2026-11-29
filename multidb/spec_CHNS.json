@@ -1,0 +1,34 @@
+{
+ "db": "CHNS",
+ "A": [
+  "glucose",
+  "HbA1c",
+  "tc",
+  "tg",
+  "HDL_C",
+  "LDL_C",
+  "APO_A",
+  "APO_B"
+ ],
+ "B": [
+  "ua",
+  "cre",
+  "urea",
+  "HS_CRP",
+  "hgb",
+  "wbc",
+  "rbc",
+  "plt"
+ ],
+ "units": [
+  "W2009_01",
+  "W2009_02"
+ ],
+ "n_by_unit": {
+  "W2009_01": 3327,
+  "W2009_02": 3327
+ },
+ "n_candidates": 2,
+ "source": "China Health and Nutrition Survey blood biomarkers (glycemia, lipids, renal function, blood count)",
+ "note": "unit = survey year x disjoint chunk"
+}

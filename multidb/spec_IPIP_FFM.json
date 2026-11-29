@@ -1,0 +1,54 @@
+{
+ "db": "IPIP_FFM",
+ "A": [
+  "EXT1",
+  "EXT2",
+  "EXT3",
+  "EXT4",
+  "EST1",
+  "EST2",
+  "EST3",
+  "EST4"
+ ],
+ "B": [
+  "AGR1",
+  "AGR2",
+  "AGR3",
+  "AGR4",
+  "CSN1",
+  "CSN2",
+  "CSN3",
+  "CSN4"
+ ],
+ "units": [
+  "IPIP_01",
+  "IPIP_02",
+  "IPIP_03",
+  "IPIP_04",
+  "IPIP_05",
+  "IPIP_06",
+  "IPIP_07",
+  "IPIP_08",
+  "IPIP_09",
+  "IPIP_10",
+  "IPIP_11",
+  "IPIP_12"
+ ],
+ "n_by_unit": {
+  "IPIP_01": 4000,
+  "IPIP_02": 4000,
+  "IPIP_03": 4000,
+  "IPIP_04": 4000,
+  "IPIP_05": 4000,
+  "IPIP_06": 4000,
+  "IPIP_07": 4000,
+  "IPIP_08": 4000,
+  "IPIP_09": 4000,
+  "IPIP_10": 4000,
+  "IPIP_11": 4000,
+  "IPIP_12": 4000
+ },
+ "n_candidates": 12,
+ "source": "Open-Source Psychometrics IPIP Big-Five Factor Markers",
+ "note": ""
+}

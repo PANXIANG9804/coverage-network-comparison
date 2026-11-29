@@ -1,0 +1,45 @@
+{
+ "db": "IFLS",
+ "A": [
+  "cesd_A",
+  "cesd_B",
+  "cesd_C",
+  "cesd_D",
+  "cesd_E",
+  "cesd_F",
+  "cesd_G",
+  "cesd_H",
+  "cesd_I",
+  "cesd_J"
+ ],
+ "B": [
+  "sw00",
+  "sw01",
+  "sw02",
+  "sw03",
+  "sw04",
+  "sw05",
+  "sw06",
+  "sw12"
+ ],
+ "units": [
+  "IFLS5_01",
+  "IFLS5_02",
+  "IFLS5_03",
+  "IFLS5_04",
+  "IFLS5_05",
+  "IFLS5_06",
+  "IFLS5_07"
+ ],
+ "n_by_unit": {
+  "IFLS5_01": 4000,
+  "IFLS5_02": 4000,
+  "IFLS5_03": 4000,
+  "IFLS5_04": 4000,
+  "IFLS5_05": 4000,
+  "IFLS5_06": 4000,
+  "IFLS5_07": 4000
+ },
+ "source": "Indonesia Family Life Survey wave 5: CES-D 10 items and subjective well-being ladder items",
+ "note": "unit = disjoint random chunk of IFLS5"
+}

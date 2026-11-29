@@ -1,0 +1,54 @@
+{
+ "db": "GSHS",
+ "A": [
+  "Q6",
+  "Q10",
+  "Q11",
+  "Q12",
+  "Q13",
+  "Q14",
+  "Q22",
+  "Q23"
+ ],
+ "B": [
+  "Q27",
+  "Q30",
+  "Q49",
+  "Q50",
+  "Q51",
+  "Q52",
+  "Q53",
+  "Q54"
+ ],
+ "units": [
+  "ARE_2016_GSHS_V01|ARE2016 (National)",
+  "FJI_2016_GSHS_V01|fji2016",
+  "IDN_2015_GSHS_V01|IDN2015_Public_Use_national",
+  "IDN_2015_GSHS_V01|IDN2015_Public_Use_restofcountry",
+  "MAR_2006_GSHS_V01|MAR2006_public_use",
+  "MNG_2010_GSHS_V01|MNG2010_National_Public_Use",
+  "MUS_2017_GSHS_V01|MUBH2017_GSHS_Data_Public_Use",
+  "OMN_2015_GSHS_V01|OMN2015_Public_Use",
+  "PSE_2010_GSHS_V01|PSE2010_Gaza_Public_Use",
+  "THA_2015_GSHS_V01|THA2015_Public_Use_national",
+  "TLS_2015_GSHS_V01|TLH2015_Public_Use",
+  "TZA_2014_GSHS_V01|TZA2014_Public_Use"
+ ],
+ "n_by_unit": {
+  "ARE_2016_GSHS_V01|ARE2016 (National)": 4000,
+  "FJI_2016_GSHS_V01|fji2016": 3074,
+  "IDN_2015_GSHS_V01|IDN2015_Public_Use_national": 4000,
+  "IDN_2015_GSHS_V01|IDN2015_Public_Use_restofcountry": 3559,
+  "MAR_2006_GSHS_V01|MAR2006_public_use": 2189,
+  "MNG_2010_GSHS_V01|MNG2010_National_Public_Use": 4000,
+  "MUS_2017_GSHS_V01|MUBH2017_GSHS_Data_Public_Use": 2616,
+  "OMN_2015_GSHS_V01|OMN2015_Public_Use": 2863,
+  "PSE_2010_GSHS_V01|PSE2010_Gaza_Public_Use": 2030,
+  "THA_2015_GSHS_V01|THA2015_Public_Use_national": 4000,
+  "TLS_2015_GSHS_V01|TLH2015_Public_Use": 3066,
+  "TZA_2014_GSHS_V01|TZA2014_Public_Use": 3145
+ },
+ "n_candidates": 73,
+ "source": "WHO Global School-based Student Health Survey public-use files: 16 questionnaire items with least nonresponse across country files",
+ "note": "items chosen by data across 137 files with n>=2500; unit = country-year file"
+}

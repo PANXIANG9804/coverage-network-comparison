@@ -1,0 +1,52 @@
+{
+ "db": "MHAS",
+ "A": [
+  "depres",
+  "effort",
+  "enlife",
+  "flone",
+  "fsad",
+  "ftired",
+  "sleepr",
+  "whappy"
+ ],
+ "B": [
+  "batha",
+  "beda",
+  "dressa",
+  "eata",
+  "toilta",
+  "walkra"
+ ],
+ "units": [
+  "W1_01",
+  "W1_02",
+  "W2_01",
+  "W2_02",
+  "W3_01",
+  "W3_02",
+  "W4_01",
+  "W4_02",
+  "W5_01",
+  "W5_02",
+  "W6_01",
+  "W6_02"
+ ],
+ "n_by_unit": {
+  "W1_01": 4000,
+  "W1_02": 4000,
+  "W2_01": 4000,
+  "W2_02": 4000,
+  "W3_01": 4000,
+  "W3_02": 4000,
+  "W4_01": 4000,
+  "W4_02": 4000,
+  "W5_01": 4000,
+  "W5_02": 4000,
+  "W6_01": 4000,
+  "W6_02": 4000
+ },
+ "n_candidates": 12,
+ "source": "Harmonized MHAS: CES-D items and ADL difficulties",
+ "note": "unit = wave x disjoint chunk"
+}

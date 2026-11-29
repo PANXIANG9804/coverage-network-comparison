@@ -1,0 +1,38 @@
+{
+ "db": "BIG5",
+ "A": [
+  "E1",
+  "E2",
+  "E3",
+  "E4",
+  "N1",
+  "N2",
+  "N3",
+  "N4"
+ ],
+ "B": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "C1",
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "units": [
+  "BIG5_01",
+  "BIG5_02",
+  "BIG5_03",
+  "BIG5_04"
+ ],
+ "n_by_unit": {
+  "BIG5_01": 4000,
+  "BIG5_02": 4000,
+  "BIG5_03": 4000,
+  "BIG5_04": 4000
+ },
+ "n_candidates": 4,
+ "source": "Open-Source Psychometrics Big Five (IPIP 50), separate sample",
+ "note": ""
+}

@@ -1,0 +1,51 @@
+{
+ "db": "TIMSS2023G4",
+ "A": [
+  "ASBGHRL",
+  "ASBGSSB",
+  "ASBGSB",
+  "ASBGSLM",
+  "ASBGSCM",
+  "ASBGICM",
+  "ASBGDML"
+ ],
+ "B": [
+  "ASBGSLS",
+  "ASBGSCS",
+  "ASBGICS",
+  "ASBGDSL",
+  "ASBGSEC",
+  "ASBGVEP"
+ ],
+ "units": [
+  "ARM",
+  "BGR",
+  "BHR",
+  "BRA",
+  "CHL",
+  "CZE",
+  "ESP",
+  "FIN",
+  "JOR",
+  "MAC",
+  "MKD",
+  "UZB"
+ ],
+ "n_by_unit": {
+  "ARM": 3342,
+  "BGR": 3750,
+  "BHR": 3560,
+  "BRA": 4000,
+  "CHL": 2271,
+  "CZE": 4000,
+  "ESP": 4000,
+  "FIN": 4000,
+  "JOR": 3970,
+  "MAC": 4000,
+  "MKD": 3047,
+  "UZB": 3042
+ },
+ "n_candidates": 52,
+ "source": "IEA TIMSS 2023 grade 4 student questionnaire scales",
+ "note": "63 country files scanned, 63 with all scales"
+}

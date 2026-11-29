@@ -1,0 +1,40 @@
+{
+ "db": "HEXACO",
+ "A": [
+  "HSinc1",
+  "HFair1",
+  "HGree1",
+  "EFear1",
+  "EAnxi1",
+  "EDepe1",
+  "XExpr1",
+  "XSoci1"
+ ],
+ "B": [
+  "AForg1",
+  "AGent1",
+  "AFlex1",
+  "COrga1",
+  "CDili1",
+  "CPerf1",
+  "OInqu1",
+  "OCrea1"
+ ],
+ "units": [
+  "HEXACO_01",
+  "HEXACO_02",
+  "HEXACO_03",
+  "HEXACO_04",
+  "HEXACO_05"
+ ],
+ "n_by_unit": {
+  "HEXACO_01": 4000,
+  "HEXACO_02": 4000,
+  "HEXACO_03": 4000,
+  "HEXACO_04": 4000,
+  "HEXACO_05": 4000
+ },
+ "n_candidates": 5,
+ "source": "Open-Source Psychometrics HEXACO-PI-R items",
+ "note": ""
+}
